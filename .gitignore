@@ -25,3 +25,13 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Debug / temporary scripts
+_check_images.php
+create-user.php
+fix-auth.php
+*.stackdump
+
+# OS
+desktop.ini
+ehthumbs.db
